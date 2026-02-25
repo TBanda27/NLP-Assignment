@@ -2,3 +2,4 @@
 *.joblib
 __pycache__/
 *.png
+Task2/code/blog_gender_classifier_executed.ipynb
